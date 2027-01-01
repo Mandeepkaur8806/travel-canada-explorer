@@ -1,3 +1,4 @@
 Travel Canada Explorer helps newcomers and visitors plan trips across Canada without jumping between dozens of websites. Users browse destinations by province and category, switch between English and French, and an admin dashboard manages destinations with create, edit and delete. I built it with PHP, MySQL, JavaScript and CSS, and it is live on the web. As a newcomer to Canada myself, I know how hard it is to find clear, budget-friendly travel information in one place — this is the tool I wished existed.
 
 I am actively improving it. My next steps are a free-vs-paid filter with price badges, destination search, destination detail pages, favourites, and mobile polish. I took help from AI where needed — for debugging, deployment guidance and reviewing fixes — and I tested each change on the live site myself
+check it now at  https://mandeepkaur.rf.gd 
